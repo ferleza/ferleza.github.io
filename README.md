@@ -1,2 +1,2 @@
 # ferleza.github.io
-Calculate your own dilutions
+Dilute-o-matic
